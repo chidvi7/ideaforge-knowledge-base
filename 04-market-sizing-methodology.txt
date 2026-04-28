@@ -1,0 +1,165 @@
+MARKET SIZING METHODOLOGY — TAM SAM SOM FRAMEWORK
+Source: Andreessen Horowitz, Sequoia Capital pitch frameworks, Harvard Business School case methodology
+Category: Framework
+================================================
+
+OVERVIEW
+--------
+Market sizing is one of the most misunderstood and most important elements of startup strategy. Investors use market size to determine if a startup can return their fund. Founders use it to understand their opportunity ceiling. Getting this wrong — either inflating or deflating — costs companies funding and strategic focus.
+
+THE THREE LAYERS OF MARKET SIZE
+--------------------------------
+
+TAM — Total Addressable Market
+Definition: The total revenue opportunity if you captured 100% of the market with no competition.
+Reality: You will never capture 100%. TAM is the ceiling, not the target.
+
+Calculation approaches:
+1. Top-down: Start with total industry data from research reports (Gartner, IDC, NASSCOM), then narrow to your specific category
+2. Bottom-up: Start with your unit price × total potential customers (more credible with investors)
+3. Value theory: What's the total value created/saved by your solution across all potential users?
+
+Example (bottom-up):
+Business: HR software for Indian SMBs
+- Total Indian SMBs: 63 million
+- SMBs with 10-200 employees (your target): 4.2 million
+- Percentage who would use digital HR software: 15% (validated by similar tools' penetration)
+- Potential customers: 630,000
+- Average annual contract value (ACV): ₹24,000/year
+- TAM: 630,000 × ₹24,000 = ₹15,120 crore (~$1.8 billion)
+
+SAM — Serviceable Addressable Market
+Definition: The portion of TAM you can realistically reach with your current product, business model, and geographic focus.
+
+Narrowing factors for SAM:
+- Geographic constraints (you're only launching in 5 cities first)
+- Language/regulatory constraints
+- Distribution limitations (only selling through one channel)
+- Product capability (your MVP only serves one industry vertical)
+
+Continuing the example:
+- You're launching only in 4 metros first (Mumbai, Delhi, Bangalore, Hyderabad)
+- These metros contain 12% of target SMBs: 75,600 companies
+- Your current product only handles payroll + attendance (not full HR): Only 40% of HR software buyers need just this
+- SAM: 75,600 × 40% × ₹24,000 = ₹725 crore (~$87 million)
+
+SOM — Serviceable Obtainable Market
+Definition: The realistic slice of SAM you can capture in 3-5 years given your go-to-market capacity, competition, and resources.
+
+Typical SOM is 1-5% of SAM for an early-stage startup.
+
+Continuing the example:
+- You have 3 salespeople, each can close 5 deals/month
+- 3 years = 36 months × 15 deals/month = 540 total customer capacity
+- Average churn: 15%/year, so net customers at year 3: ~400
+- SOM: 400 × ₹24,000 = ₹96 lakhs/year ARR at year 3
+
+Investor interpretation:
+- TAM $1.8B: Large enough for a venture-scale company (✓)
+- SAM $87M: Reasonable near-term opportunity (✓)
+- SOM ₹96 lakhs: Shows you're grounded (✓, but suggests you need to show path to 10x this)
+
+COMMON MARKET SIZING MISTAKES
+-------------------------------
+
+Mistake 1: Using total industry as TAM
+Wrong: "The global HR software market is $30 billion, so our TAM is $30 billion"
+Right: Your TAM is the Indian SMB HR software market = $1.8 billion
+Why it matters: Investors know global market numbers. Using them for an India-specific B2B startup signals you haven't done real analysis.
+
+Mistake 2: "We only need 1% of the market"
+This is the most dangerous phrase in startup pitching.
+Why it fails: 1% of a $10B market is $100M — sounds achievable. But it says NOTHING about HOW you'll get there. It's math, not strategy. Investors want to know the specific path, not the percentage.
+
+Mistake 3: Assuming the market is ready for your pricing
+Always validate price sensitivity before calculating SAM.
+Method: Talk to 50 potential customers. Ask "How much would you pay?" then cut that number in half (people lie optimistically about future spending).
+
+Mistake 4: Not accounting for B2B sales cycles
+Enterprise sales cycles in India average 3-6 months for ₹10 lakh+ deals.
+This means your "year 1 revenue" projections need to account for the fact that deals signed in Q1 may not close until Q3.
+
+BOTTOM-UP MARKET SIZING TEMPLATE
+---------------------------------
+
+Step 1: Define your target customer precisely
+- Industry vertical:
+- Company size (employees or revenue):
+- Geography:
+- Decision maker title:
+- Budget holder:
+
+Step 2: Count total potential customers
+- Use: LinkedIn Sales Navigator, industry association data, government census data (MSME Ministry for India), MCA company registration data
+
+Step 3: Calculate annual contract value (ACV)
+- Price per unit × average units per customer × 12 months
+- Validate with 10 real conversations, not assumptions
+
+Step 4: Apply penetration rate
+- Year 1: 0.1-0.5% of SAM (be conservative)
+- Year 3: 1-3% of SAM
+- Year 5: 3-8% of SAM
+
+Step 5: Apply churn
+- B2B SaaS churn (India average): 12-20% annually
+- B2C churn: 40-60% annually (much higher)
+- Net customers = new customers acquired - churned customers
+
+INDIA-SPECIFIC MARKET SIZING DATA
+-----------------------------------
+
+Total Indian internet users (2024): 850 million
+Smartphone users: 750 million
+UPI-enabled users: 400 million (actively transacting)
+E-commerce buyers: 230 million
+Online education users: 150 million
+Telemedicine users: 80 million
+
+Business counts:
+- Registered companies (MCA): 2.5 million
+- MSMEs: 63 million
+- GST-registered businesses: 18 million
+- Formal sector employees: 23 million
+- Gig workers: 15 million (growing rapidly)
+
+Consumer spending by category (annual per household):
+- Food & groceries: ₹1.2 lakhs
+- Housing: ₹96,000
+- Transportation: ₹48,000
+- Education: ₹36,000
+- Healthcare: ₹24,000
+- Entertainment: ₹18,000
+- Clothing: ₹18,000
+- Personal care: ₹12,000
+
+Digital spend (monthly, urban India):
+- OTT subscriptions (per household): ₹450
+- Online food delivery: ₹1,200
+- Online grocery: ₹2,400
+- Ed-tech subscriptions: ₹800
+- Fitness apps: ₹300
+
+SECTOR MARKET SIZE QUICK REFERENCE (India, 2024)
+-------------------------------------------------
+EdTech: $6 billion (growing to $30B by 2030)
+HealthTech: $22 billion (growing to $45B by 2030)
+Fintech: $31 billion (growing to $420B by 2030 — includes payments, lending)
+D2C Consumer: $60 billion (growing to $300B by 2030)
+B2B SaaS: $18 billion (growing to $70B by 2030)
+AgriTech: $780 million (growing to $24B by 2030)
+LogiTech: $5.5 billion
+TravelTech: $9.4 billion
+PropTech: $8.1 billion
+HRTech: $3.2 billion
+LegalTech: $380 million
+CleanTech/EVs: $7.9 billion
+
+MARKET SIZING IN THE PITCH DECK
+---------------------------------
+Slide structure investors expect:
+1. Market size slide: TAM → SAM → SOM with clear methodology shown
+2. Next slide: How you will capture SOM (specific GTM actions, not "word of mouth")
+3. Financial projections must be consistent with SOM (if SOM is ₹100 crore, year-5 revenue can't be ₹500 crore)
+
+The biggest credibility signal: Doing your own primary research (talking to real customers) and citing it alongside secondary data. "Our analysis of 150 customer interviews in Mumbai SMBs showed..." is 10x more credible than a Gartner report quote.

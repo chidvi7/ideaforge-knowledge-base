@@ -1,0 +1,95 @@
+PRODUCT-MARKET FIT INDICATORS
+Source: Marc Andreessen (coined PMF), Sean Ellis PMF survey, Brian Balfour retention analysis
+Category: Framework
+================================================
+
+DEFINITION
+----------
+Product-Market Fit (PMF) is when a product satisfies strong market demand. Marc Andreessen: "PMF means being in a good market with a product that can satisfy that market." The feeling of PMF: "The market is pulling the product out of you."
+
+SEAN ELLIS PMF SURVEY
+----------------------
+The simplest PMF test. Ask users: "How would you feel if you could no longer use this product?"
+Scores:
+- Very disappointed: TARGET above 40%
+- Somewhat disappointed
+- Not disappointed
+- N/A (no longer use)
+
+Result interpretation:
+Above 40% "very disappointed": Strong PMF signal. Scale.
+20-40%: PMF in progress. Identify segment where score is highest. Double down on them.
+Below 20%: No PMF yet. Do not scale. Fix product first.
+
+Superhuman (email app) used this to achieve 58% "very disappointed" before launch.
+Average SaaS company that scales successfully: 45-60% at time of scaling.
+
+QUANTITATIVE PMF INDICATORS
+-----------------------------
+
+Retention curves (most reliable PMF signal):
+Good retention: Curve flattens above 25-30% at month 3
+Poor retention: Curve keeps declining toward 0% — means users never find lasting value
+
+Day-1 retention: % of users who return the day after first use
+- World class: Above 60%
+- Good: 40-60%
+- Needs work: Below 40%
+
+Day-7 retention: % of users still using after 7 days
+- World class: Above 35%
+- Good: 20-35%
+- Needs work: Below 20%
+
+Day-30 retention: % of users still using after 30 days
+- World class: Above 20%
+- Good: 10-20%
+- No PMF signal: Below 10%
+
+NPS (Net Promoter Score) benchmarks:
+Formula: % Promoters (9-10 score) minus % Detractors (0-6 score)
+Above 70: World class (Apple, Netflix at peak)
+50-70: Excellent
+30-50: Good
+0-30: Acceptable, room for improvement
+Below 0: Serious problem
+
+B2B SaaS specific PMF metrics:
+- Net Revenue Retention (NRR) above 100%: Existing customers paying more over time — strong PMF
+- Time to value (TTV) under 24 hours: Users experience core value on day 1
+- Support ticket volume declining per user as base grows: Product is self-explanatory
+
+QUALITATIVE PMF INDICATORS
+-----------------------------
+Signs you have PMF:
+- You can't keep up with inbound demand without marketing
+- Customers complain loudly when you have downtime
+- Users find creative use cases you never imagined
+- High-quality unsolicited word-of-mouth referrals
+- Enterprise customers calling YOU instead of you chasing them
+- Press covers you without a PR campaign
+
+Signs you don't have PMF:
+- Sales require heroic effort for every single deal
+- Users say "I'll try it eventually" (not urgently)
+- High churn rate despite good onboarding
+- Users need extensive support to get started
+- Referrals don't happen organically
+
+THE PMF JOURNEY IN INDIA
+--------------------------
+Indian market PMF takes longer because:
+- Trust building is slower (3-5 interactions before purchase)
+- Price sensitivity requires more iteration on pricing
+- Regional variation means Bangalore PMF ≠ Lucknow PMF
+- Language barrier limits organic sharing across regions
+
+Average time to PMF by sector (India):
+B2B SaaS targeting enterprises: 18-30 months
+B2B SaaS targeting SMBs: 12-18 months
+B2C consumer apps: 6-12 months
+D2C brands: 8-18 months
+Marketplace: 12-24 months
+EdTech: 8-15 months
+
+PMF is a journey, not a destination: Amazon has PMF in e-commerce but had to find it again in cloud (AWS), devices (Fire TV), and advertising. PMF in one market doesn't transfer to the next.

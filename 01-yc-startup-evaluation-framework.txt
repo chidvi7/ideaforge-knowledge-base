@@ -1,0 +1,164 @@
+YC STARTUP EVALUATION FRAMEWORK
+Source: Y Combinator — Internal Evaluation Criteria (Synthesized from public YC resources)
+Category: Framework
+================================================
+
+OVERVIEW
+--------
+Y Combinator (YC) is the world's most successful startup accelerator, having funded over 4,000 companies including Airbnb, Stripe, Dropbox, Coinbase, and Reddit. Their combined valuation exceeds $600 billion. YC evaluates thousands of applications per batch and accepts roughly 1-2% of applicants. Understanding their evaluation framework gives founders a rigorous lens for self-assessment.
+
+THE FOUR PRIMARY EVALUATION DIMENSIONS
+---------------------------------------
+
+1. FOUNDER QUALITY (Weight: ~40% of decision)
+
+YC consistently states that they "bet on founders, not ideas." The founding team is the single most weighted factor.
+
+What YC looks for in founders:
+- Relentlessly resourceful: Can the founder solve problems with limited resources?
+- Technical depth OR deep domain expertise (not just a business person with an idea)
+- Evidence of shipping: Have they built something before, even small?
+- Coachability: Do they listen and update beliefs based on evidence?
+- Determination over intelligence: Persistence matters more than raw IQ
+- Good at talking to users: Do they understand customer pain firsthand?
+
+Red flags in founders:
+- Founders who haven't talked to any potential customers
+- All-business, no-technical founding teams for technical products
+- Founders who can't explain why THEY are uniquely positioned to solve this
+- Over-reliance on a single person (solo founders are harder, not impossible)
+
+The "made something people want" test: YC's motto. Founders must demonstrate they've validated demand, not just assumed it.
+
+2. MARKET SIZE (Weight: ~30% of decision)
+
+YC primarily invests for outlier outcomes — companies that can reach $1 billion+ in valuation. This requires large markets.
+
+YC's market size framework:
+- TAM (Total Addressable Market): Must be at least $1 billion, ideally $10B+
+- YC prefers "large market now" over "will be large someday" (though exceptions exist)
+- They consider whether the startup can capture 1-5% of the market and still be a billion-dollar company
+- Market growth rate matters: a $2B market growing at 40% YoY is more interesting than a $5B market shrinking
+
+Common mistake: Founders confuse total industry revenue with addressable market.
+Example: "The global food industry is $8 trillion" — this is NOT your TAM if you're a restaurant software company targeting India. Your TAM is Indian restaurant software spending, which might be $200 million.
+
+Beachhead strategy: YC accepts companies with small initial markets if there's a clear path to expanding — like how Amazon started with books.
+
+3. PRODUCT / IDEA (Weight: ~20% of decision)
+
+YC evaluates the idea for:
+- Insight: Does the founder see something the market doesn't yet?
+- Timing: Why is now the right time for this?
+- Differentiation: What is 10x better vs existing alternatives?
+- Simplicity: Can it be explained in one clear sentence?
+
+The "why now" question: YC partner Paul Graham calls this the most important question. Markets that seem obvious in hindsight were always made possible by a specific change — regulatory, technological, behavioral. What changed that makes your idea work now when it wouldn't have 5 years ago?
+
+4. TRACTION (Weight: ~10% of decision at early stage, much higher for growth stage)
+
+Early stage (pre-revenue):
+- Letters of intent (LOIs) from potential customers
+- Waitlist signups
+- User interviews confirming pain point
+- Working prototype or MVP
+
+Growth stage:
+- Revenue growth rate (YC loves Week-over-Week growth of 5-7%)
+- Retention metrics (churning users is a red flag)
+- Net Promoter Score (NPS above 50 is strong)
+- Organic growth vs paid growth ratio
+
+YC's growth benchmark: "A good startup grows 10% per week during YC. At that rate, you 25x in a year."
+
+THE YC APPLICATION QUESTIONS (What They Actually Ask)
+------------------------------------------------------
+
+1. "Describe what your company does in 50 characters or less."
+   → Forces clarity. If you can't do this, your positioning is unclear.
+
+2. "What is your company going to make?"
+   → They want specifics, not categories. "AI software" is wrong. "AI tool that automates invoice reconciliation for Indian SMBs" is right.
+
+3. "Why did you pick this idea to work on?"
+   → They're testing for genuine insight, not trend-chasing.
+
+4. "How do you know people want this?"
+   → Evidence of demand. Not "surveys showed interest." Real evidence: people paying, using, repeatedly returning.
+
+5. "What's new about what you're doing?"
+   → The insight question. What do you believe that most people don't?
+
+6. "Who are your competitors and what do you understand about them that they don't?"
+   → Every market has alternatives. Saying "no competitors" is an automatic red flag — it means you haven't done research.
+
+7. "How will you get users?"
+   → Not "social media and word of mouth." Specific, realistic, scalable channel strategy.
+
+8. "If you had 10 million dollars, what would you do?"
+   → Tests clarity of scaling strategy.
+
+YC RED FLAGS (Automatic Disqualifiers)
+---------------------------------------
+- "We have no competitors" (always wrong — even manual processes are competitors)
+- "We just need 1% of the market" (shows you don't understand your own GTM)
+- "Our technology is proprietary" with no evidence or defensibility
+- Founders who haven't used their own product
+- Business models that depend entirely on a single large partnership
+- Overly complex products for early stage
+
+YC GREEN FLAGS (Automatic Interest)
+-------------------------------------
+- Founders who ARE the target user (built it to solve their own pain)
+- Evidence of organic growth without marketing spend
+- Former employees of companies in the same space ("I saw this problem every day at my previous company")
+- Multiple pivots with learning evidence (shows adaptability)
+- Technical founders with deep domain expertise
+
+THE PAUL GRAHAM ESSAYS — KEY INSIGHTS FOR FOUNDERS
+----------------------------------------------------
+
+From "Do Things That Don't Scale":
+- The best startups start with manual, unscalable actions to acquire first users
+- Airbnb founders personally photographed apartments for early hosts
+- The goal of unscalable tactics is to learn, not to scale
+- If you can't get 10 users to love you, you can't get 1,000 to like you
+
+From "Default Alive or Default Dead":
+- Every startup is either "default alive" (can reach profitability on current trajectory) or "default dead" (will run out of money before profitability)
+- Calculate: monthly revenue growth rate, monthly expenses, runway
+- If you're default dead, either cut burn or grow faster — there is no third option
+
+From "Startup = Growth":
+- A startup is a company designed to grow fast
+- Growth is the core metric — not users, not revenue, but growth rate
+- If you're not growing, you need to understand exactly why
+
+INDIA-SPECIFIC YC CONTEXT
+--------------------------
+- YC has funded 100+ Indian startups as of 2024
+- Top funded Indian YC companies: Razorpay, CRED, Meesho, ClearTax, Zepto
+- YC India batches show strong presence in fintech, D2C, SaaS, and agritech
+- Common YC feedback for Indian startups: "Think globally from day one, don't limit TAM to India"
+- Indian founders often underestimate market size by focusing only on urban India (Tier-1 cities are only ~12% of Indian population)
+
+KEY METRICS YC WATCHES
+-----------------------
+- MoM (Month-over-Month) revenue growth: 15-20% is exceptional, 10% is good
+- Gross Margin: Software should be 70%+, marketplaces 20-40%, e-commerce 10-30%
+- CAC Payback Period: Under 12 months for B2B, under 6 months for B2C is ideal
+- Net Revenue Retention (NRR): Above 100% means existing customers are spending more over time
+- Burn Multiple: Amount burned per dollar of ARR added — below 1.5x is healthy
+
+SUMMARY CHECKLIST — Is Your Startup YC-Ready?
+----------------------------------------------
+□ Can you explain it in one sentence?
+□ Have you talked to at least 25 potential customers?
+□ Do you have evidence of demand (not just interest)?
+□ Is the market at least $1 billion?
+□ Why are YOU the right person to build this?
+□ Why is NOW the right time?
+□ Do you have a specific first customer acquisition plan?
+□ What will you do in 3 months if this works? If it doesn't?
+□ Can you grow 10% week-over-week for 3 months?
+□ Do you have complementary co-founders covering tech + business?

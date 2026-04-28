@@ -1,0 +1,81 @@
+UNIT ECONOMICS FUNDAMENTALS
+Source: a16z, Sequoia Capital, Bessemer Venture Partners SaaS benchmarks
+Category: Framework
+================================================
+
+OVERVIEW
+--------
+Unit economics answers one question: Does the business make money on each customer? A startup can have growing revenue and still be fundamentally broken if unit economics are negative.
+
+KEY METRICS
+-----------
+
+CAC — Customer Acquisition Cost
+Formula: Total Sales + Marketing Spend / Number of New Customers Acquired
+Example: ₹50 lakh spent on sales+marketing in a month, 100 new customers = ₹50,000 CAC
+India benchmarks by sector:
+- B2B SaaS (SMB): ₹8,000-25,000
+- B2B SaaS (Enterprise): ₹1,00,000-10,00,000
+- D2C E-commerce: ₹300-1,500
+- EdTech (B2C): ₹2,000-8,000
+- Fintech (lending app): ₹500-2,000
+- HealthTech: ₹1,500-5,000
+
+LTV — Lifetime Value
+Formula: Average Revenue Per User (ARPU) × Gross Margin % / Churn Rate
+Example: ₹2,000/month ARPU, 80% gross margin, 20% annual churn (1.67%/month)
+LTV = ₹2,000 × 0.80 / 0.0167 = ₹95,808
+
+The LTV:CAC ratio (most important metric):
+Below 1:1 — Every customer loses money. Fatal.
+1:1 to 3:1 — Barely viable. Burning cash to grow.
+3:1 — Healthy minimum benchmark (Sequoia standard)
+5:1+ — Excellent unit economics. Investable.
+Above 8:1 — May indicate under-investment in growth
+
+CAC Payback Period
+Formula: CAC / (Monthly ARPU × Gross Margin %)
+Example: ₹50,000 CAC / (₹2,000 × 0.80) = 31 months payback
+India benchmarks:
+- Under 6 months: Excellent (B2C), Acceptable (B2B SMB)
+- 6-12 months: Good (B2B)
+- 12-18 months: Acceptable for enterprise
+- Above 18 months: Needs improvement
+
+Churn Rate
+Monthly churn rate benchmarks for India:
+- B2B Enterprise SaaS: 0.5-2% monthly (6-24% annual) — acceptable range
+- B2B SMB SaaS: 2-5% monthly (24-60% annual) — high, needs attention
+- B2C Subscription: 5-10% monthly — typical, very competitive
+- D2C (repeat purchase rate): Should be above 35% at 90 days
+
+Gross Margin benchmarks by business type:
+- Pure SaaS: 70-85%
+- SaaS with professional services: 55-70%
+- Marketplace: 15-35% (take rate minus cost)
+- D2C physical product: 40-60%
+- E-commerce (third-party): 15-30%
+- Fintech (lending): 20-35% (after cost of capital)
+
+BURN MULTIPLE
+-------------
+Formula: Net Burn / Net New ARR Added
+The most important efficiency metric for 2023-2024.
+Under 1x: World-class efficiency
+1-1.5x: Great
+1.5-2x: Good
+2-3x: Needs improvement
+Above 3x: Poor — burning too much to grow
+
+Context: In 2021, burn multiples of 5-10x were tolerated due to cheap capital. In 2024, investors require below 2x.
+
+UNIT ECONOMICS QUICK CALCULATION TEMPLATE
+-----------------------------------------
+Monthly revenue per customer: ₹____
+Gross margin %: ____%
+Monthly gross profit per customer: ₹____
+Monthly churn rate: ____%
+LTV = Monthly gross profit / Monthly churn rate: ₹____
+CAC (from your actual spend data): ₹____
+LTV:CAC ratio: ____x
+CAC payback period (months): ____

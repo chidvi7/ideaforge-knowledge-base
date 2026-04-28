@@ -1,0 +1,101 @@
+PRICING STRATEGY FRAMEWORKS
+Source: Price Intelligently, Simon-Kucher & Partners, Madhavan Ramanujam "Monetizing Innovation"
+Category: Framework
+================================================
+
+WHY PRICING IS THE HIGHEST-LEVERAGE DECISION
+----------------------------------------------
+McKinsey research: A 1% improvement in pricing increases operating profit by 11% on average — more than a 1% improvement in volume (3.7%), variable costs (6.6%), or fixed costs (2.8%). Most startups spend 6 hours on pricing. The best companies spend 6 months.
+
+THE PRICING LADDER — CHOOSE YOUR POSITION
+------------------------------------------
+
+Cost-plus pricing (worst for startups):
+Formula: Cost of goods + desired margin = price
+Why it fails: Disconnected from value delivered to customer. Sets a floor, not a ceiling. Only works for commodity products.
+
+Competitor-based pricing:
+Formula: Look at competitor prices, position slightly above or below
+Risk: Locks you into their value perception. If you're better, you're leaving money on the table. If you're not better, you can't sustain it.
+
+Value-based pricing (best for startups):
+Formula: Price = % of value you create for the customer
+Example: Your software saves a company ₹10 lakh/year. Pricing at ₹2 lakh/year (20% of value created) is justified and leaves 80% of value for the customer. Pricing at ₹5 lakh/year (50% of value) may be justified if switching cost is low.
+
+Penetration pricing (sometimes right):
+Set price low to gain market share. Raise later. Works when: Network effects are critical (get to scale fast) / You have a clear path to raise prices after lock-in / The economics work even at low price long-term.
+Risk in India: Price increases face massive resistance. Indian customers anchor strongly to initial price. "Why are you charging more than before?" kills retention.
+
+PRICING MODELS
+--------------
+
+Per seat/user: Most common B2B SaaS
+₹X per user per month
+Good for: Collaboration tools, communication software
+Risk: Customers limit seats to control costs — caps your revenue ceiling
+
+Usage-based / consumption: Charge per API call, per transaction, per GB
+Good for: AI tools, data services, infrastructure
+Risk: Revenue is less predictable. Customers optimize usage, reducing your revenue.
+
+Flat fee / site license: One price for unlimited users
+Good for: Large enterprise deals, maximizes share of wallet
+Risk: Small companies get a great deal. You need minimum contract value.
+
+Freemium: Free basic + paid advanced
+Good for: B2C, developer tools, products with viral potential
+India data: Average freemium-to-paid conversion in India is 2-4% (vs 5-8% in USA). Plan for lower conversion.
+Rule: Free tier must be genuinely useful (drives retention) but not so good that paid isn't needed.
+
+Tiered pricing (most common): Good/Better/Best
+3 tiers: Starter (₹999/month) / Growth (₹2,999/month) / Enterprise (custom)
+Psychology: Middle option is chosen 60% of the time. The expensive option makes the middle look reasonable (decoy effect).
+
+PRICING PSYCHOLOGY — INDIA SPECIFIC
+--------------------------------------
+
+The ₹999 effect: ₹999 converts significantly better than ₹1,000 in India (same as globally, but effect is stronger in India's price-sensitive market)
+
+Annual vs monthly: Offer 2 months free for annual payment (17% discount). In India, 40% of B2B customers prefer annual prepay (predictable budgeting)
+
+EMI as conversion tool: "₹5,999 or ₹499/month" for one-time purchases increases conversion 35-45% in India. Bajaj Finserv EMI network integration dramatically improves D2C conversion.
+
+Reference pricing: Show original price crossed out. "₹2,999 ₹999" works extremely well. ASCI requires this to reflect a genuine prior price.
+
+Social proof in pricing: "3,000+ companies use our ₹2,999 plan" — legitimizes the price point through social validation.
+
+Price anchoring: Present the most expensive option first. ₹9,999/month enterprise mentioned first makes ₹2,999/month seem reasonable.
+
+Avoid round numbers for high-ticket items: ₹48,750 appears more calculated and trustworthy than ₹50,000 for enterprise deals.
+
+INDIA PRICING BENCHMARKS 2024
+-------------------------------
+B2B SaaS pricing:
+- Micro SMB (<10 employees): ₹500-1,500/month
+- Small SMB (10-50 employees): ₹1,500-5,000/month
+- Mid SMB (50-200 employees): ₹5,000-20,000/month
+- Enterprise (200+ employees): ₹20,000-2,00,000/month
+- Indian SaaS is typically 30-50% cheaper than US equivalent
+
+B2C pricing sweet spots:
+- Mass market (tier 2+): ₹49-199/month
+- Urban professionals: ₹299-599/month
+- Premium professionals: ₹699-1,499/month
+- Note: Above ₹999/month faces significant resistance in B2C India
+
+WHEN TO RAISE PRICES
+----------------------
+Signs you're underpriced:
+- Customers say "yes" immediately without negotiating (no pushback = too cheap)
+- Close rate above 80% consistently (too easy)
+- Customers don't ask about ROI or payback period (price is trivial to them)
+- Competitors are priced higher and still winning deals
+
+Price increase playbook:
+1. Grandfather existing customers for 12 months at old price
+2. Announce new pricing for new customers
+3. Give existing customers 90 days notice before price increase
+4. Frame as "investing in your product roadmap" not "we need more money"
+5. Offer annual lock-in at old price as final offer
+
+In India: Expect 10-20% churn when raising prices even if well-handled. Budget for this.

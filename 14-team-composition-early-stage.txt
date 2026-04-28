@@ -1,0 +1,101 @@
+TEAM COMPOSITION FOR EARLY-STAGE STARTUPS
+Source: First Round Capital, NFX Guild, YC research on team patterns
+Category: Framework
+================================================
+
+WHY TEAM IS THE #1 INVESTMENT CRITERION
+-----------------------------------------
+YC Partner Michael Seibel: "We invest in founders, not ideas. Ideas change. Markets change. But a great founder finds a way regardless."
+First Round Capital data: Startups with 2+ co-founders raise 30% more funding and have 163% better outcomes than solo founders on average.
+
+THE FOUNDING TEAM ARCHETYPES
+------------------------------
+
+The Ideal 2-Person Team:
+Person 1 — The Builder (CTO equivalent): Can build the entire product alone if needed. Technical depth. Ships fast.
+Person 2 — The Seller (CEO equivalent): Talks to customers daily. Closes deals. Sets strategy. Manages investors.
+Why it works: Product + Distribution. Everything else is secondary.
+
+The Ideal 3-Person Team:
+Person 1 — Builder: Technical
+Person 2 — Seller: Business/Growth
+Person 3 — Domain expert: Unique industry knowledge that creates unfair advantage
+Example: Pharma startup — Technologist + Business developer + Practicing physician = immediate credibility
+
+Solo Founder Reality:
+Not impossible — Stripe's Patrick Collison, Basecamp's Jason Fried, Notion's Ivan Zhao were solo for periods.
+Extra scrutiny from investors: "Why hasn't anyone else joined you? Does no one believe in this enough?"
+Practical challenge: No one to push back on bad decisions. No one to share the emotional burden.
+If solo: Must demonstrate exceptional clarity of vision and evidence others would join.
+
+SKILL MATRIX — WHAT EVERY EARLY TEAM NEEDS
+--------------------------------------------
+Must-have skills (someone on the founding team must have these):
+□ Can build the MVP without hiring anyone
+□ Can sell to the first 10 customers without a sales team
+□ Can make product decisions (prioritization, UX instinct)
+□ Can manage finances (basic P&L, cash flow)
+
+Nice-to-have at founding (can hire for later):
+□ Marketing / brand building
+□ Legal / compliance
+□ HR / talent acquisition
+□ Finance / CFO functions
+
+RED FLAGS IN FOUNDING TEAM COMPOSITION
+----------------------------------------
+- All technical, no one likes talking to customers (common in engineer-founders)
+- All business, no one can build anything (cannot ship MVP, dependent on hired developers)
+- 4+ co-founders with equal equity (decision paralysis, conflict probability increases exponentially)
+- Co-founders who've never worked together before (no stress test of the relationship)
+- Unequal commitment (one founder is "part-time" or "still in the old job")
+- Founders in different cities with no plan for coordination (especially in early stage)
+
+EQUITY SPLIT GUIDELINES
+-------------------------
+Equal split (50/50 for 2 founders): Most common, fairest perception, but creates deadlock risk.
+Slightly unequal (55/45 or 60/40): Designates a decision-maker. Less conflict risk.
+Strongly unequal (70/30): Appropriate only when one founder joins much later or contributes significantly less.
+Vesting schedule: 4-year vest, 1-year cliff is standard. Protects against founder leaving early.
+
+Cliff explained: If one founder leaves before 1 year, they get zero equity. After 1 year, 25% vests at once. Then monthly vesting for remaining 3 years.
+
+Employee Equity Pool: Reserve 10-15% ESOP pool before any funding. Dilute this before raising, not after.
+
+FIRST 10 HIRES — SEQUENCING MATTERS
+--------------------------------------
+Hire 1-3: Engineers who can build core product (if founders are non-technical)
+Hire 4-5: Sales person (only after founders themselves have closed 10+ customers — you need to know what works)
+Hire 6-7: Customer success (only after 50+ paying customers — handle churn and expansion)
+Hire 8: Marketing (only when you have a product that converts and a story that's working)
+Hire 9-10: Operations/finance (when complexity of running the company takes too much founder time)
+
+WHAT NOT TO HIRE EARLY
+------------------------
+- VP of anything before Series A (premature optimization)
+- BD (Business Development) before you have a proven product (nothing to partner on)
+- PR firm before you have traction (no story to tell)
+- Advisors with equity before they've given you 10+ hours of actionable help
+- "Culture hire" — everyone must be a skill hire at this stage
+
+INDIA-SPECIFIC HIRING REALITIES
+---------------------------------
+Senior talent is expensive and scarce:
+- IIT/IIM graduates with 3+ years experience: ₹25-50 lakh per year packages
+- Experienced product managers: ₹20-40 lakh
+- Strong growth marketers: ₹15-30 lakh
+- Enterprise sales (5+ years): ₹20-40 lakh
+
+Early startup equity compensation:
+- First 10 employees: 0.5-2% ESOP each (varies by role and experience)
+- First 25 employees: 0.1-0.5% each
+- Employee 26-50: 0.05-0.1% each
+- In India, ESOP taxation is at exercise (when you use the options), not at grant — this is more favorable than in some other countries
+
+Where to find talent:
+- LinkedIn (expensive but works for senior roles)
+- IIT/IIM placement cells (expensive, batch timing constraint)
+- Angel/founder networks (referrals are gold)
+- Instahyre, Cutshort (startup-focused job platforms, cheaper than LinkedIn)
+- NIT alumni networks (often overlooked, excellent quality)
+- Internship to full-time pipeline (IIT/NIT interns, convert the best ones)

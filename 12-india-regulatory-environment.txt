@@ -1,0 +1,128 @@
+INDIA REGULATORY ENVIRONMENT FOR STARTUPS
+Source: DPIIT, RBI, SEBI, MCA official guidelines, Nishith Desai Associates
+Category: Market Data
+================================================
+
+STARTUP INDIA FRAMEWORK
+------------------------
+DPIIT Recognition:
+- Free registration at startupindia.gov.in
+- Eligibility: Incorporated less than 10 years ago, turnover under ₹100 crore, working on innovative/scalable solution
+- Benefits: 3-year income tax holiday (Section 80-IAC), capital gains tax exemption, self-certification for 6 labor laws
+
+Process: Register online → DPIIT certificate issued in 2-3 days → Apply for tax benefits separately
+
+CORPORATE STRUCTURE OPTIONS
+-----------------------------
+Private Limited Company (Pvt Ltd):
+- Most common startup structure
+- Minimum 2 directors, 2 shareholders
+- Required for raising VC funding (angels can invest in any structure, VCs require Pvt Ltd)
+- Annual compliance: Filing with MCA, statutory audit, board meetings
+- Cost to incorporate: ₹10,000-25,000 via CA or online platforms
+
+LLP (Limited Liability Partnership):
+- Simpler compliance than Pvt Ltd
+- Cannot issue equity shares (blocks VC funding)
+- Good for service businesses not seeking institutional investment
+
+OPC (One Person Company):
+- For solo founders initially
+- Can convert to Pvt Ltd later
+- Limited to ₹2 crore turnover before mandatory conversion
+
+Flip structure (Delaware + India subsidiary):
+- Many VC-backed startups incorporate in USA (Delaware) with Indian subsidiary
+- Allows US dollar investment, easier international expansion
+- Required: FEMA compliance, transfer pricing regulations apply
+
+SECTOR-SPECIFIC REGULATIONS
+-----------------------------
+
+FINTECH:
+- Payments: RBI Payment Aggregator license required for merchants accepting digital payments (₹25 crore net worth requirement)
+- Lending: NBFC license required (₹2 crore minimum capital, RBI approval), or partner with licensed NBFC
+- Insurance: IRDAI license required to underwrite (very high capital requirement), or become insurance broker/aggregator (lower barrier)
+- Crypto: Regulatory grey area as of 2024 — 30% tax on gains, 1% TDS on transactions, no formal regulatory framework yet
+- Digital lending (BNPL): RBI guidelines 2022 significantly tightened — first loss default guarantees restricted
+
+HEALTHTECH:
+- Telemedicine: Telemedicine Practice Guidelines 2020 — doctors must be registered with Indian Medical Register
+- E-pharmacy: No federal law yet, but courts have restricted in some states. Bill pending.
+- Medical devices: CDSCO approval required (varies by class — Class A low risk to Class D high risk)
+- Health data: Digital Personal Data Protection Act 2023 — health data classified as sensitive personal data, stricter consent requirements
+
+EDTECH:
+- No specific EdTech regulation, but consumer protection laws apply
+- AICTE guidelines apply if certifying technical education
+- UGC regulations apply for degrees
+- Consumer protection: ASCI guidelines on misleading advertising (placement guarantees are highly scrutinized)
+
+FOOD/BEVERAGE:
+- FSSAI license mandatory — central or state based on turnover
+- Central FSSAI: Annual turnover above ₹20 crore
+- State FSSAI: ₹12 lakh - ₹20 crore
+- Registration (basic): Under ₹12 lakh
+- Cloud kitchens have same requirements as physical restaurants
+
+AGRITECH:
+- APMC (Agricultural Produce Market Committee) regulations vary by state
+- Some states allow direct farmer-to-buyer (Andhra Pradesh, Maharashtra reformed)
+- Others require going through APMC mandis
+- Essential Commodities Act affects pricing and storage of certain crops
+- Drone regulations (DGCA): Drone use in agriculture requires remote pilot certificate
+
+E-COMMERCE:
+- FDI policy: 100% FDI allowed in marketplace model, 0% in inventory model (B2C retail)
+- Consumer Protection (E-Commerce) Rules 2020: Mandatory disclosure requirements
+- No inventory ownership: Platforms cannot have ownership stake in sellers listed on them
+- Flash sales: Restricted to prevent predatory pricing (Amazon, Flipkart affected)
+
+DATA PROTECTION — CRITICAL FOR ALL STARTUPS
+--------------------------------------------
+Digital Personal Data Protection Act 2023 (DPDPA):
+- Effective from 2024 in phased manner
+- Consent required for processing personal data
+- Data minimization: Collect only what's necessary
+- Data localization: Sensitive data must be stored in India
+- Right to erasure: Users can demand data deletion
+- Penalties: Up to ₹250 crore for data breaches
+
+Practical implications:
+- Update privacy policy and consent flows before launch
+- Implement data deletion mechanism
+- Appoint Data Protection Officer if processing large scale personal data
+- Keep audit logs of consent
+
+LABOR LAWS (Simplified 2024)
+------------------------------
+4 Labour Codes consolidating 29 old laws (implementation in progress, states adopting):
+1. Code on Wages
+2. Industrial Relations Code
+3. Social Security Code
+4. Occupational Safety, Health and Working Conditions Code
+
+Startup-relevant rules:
+- Under 10 employees: Minimal compliance requirements
+- 10-50 employees: Shops & Establishment Act registration, ESIC/PF if wages above ₹21,000/month
+- Above 50 employees: Full compliance including mandatory crèche facilities, formal HR policies
+
+IP PROTECTION
+--------------
+Trademark: File at IP India website. ₹4,500 per class for startups. Process: 18-24 months for registration. File early — trademark disputes are common.
+
+Patent: Indian patent for software is extremely hard (Indian Patents Act excludes software per se). File in USA for software patents if international protection needed.
+
+Copyright: Automatic on creation. No registration required but registration provides legal evidence.
+
+KEY GOVERNMENT SCHEMES FOR STARTUPS
+-------------------------------------
+Startup India Seed Fund Scheme: Grants up to ₹20 lakh for validation, ₹50 lakh for prototype, ₹1.5 crore for market entry. Apply through selected incubators.
+
+SIDBI's SIDBI Fund of Funds: ₹10,000 crore fund investing in VC funds that invest in startups. Indirect support.
+
+Production Linked Incentive (PLI): 13 sectors, significant subsidies for manufacturing startups.
+
+Make in India: Defense, electronics, food processing — government procurement preferences for Indian manufacturers.
+
+PM Mudra Yojana: Loans up to ₹10 lakh for small businesses without collateral.

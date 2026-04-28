@@ -1,0 +1,83 @@
+FUNDRAISING READINESS CHECKLIST
+Source: Y Combinator, First Round Capital, Sequoia India pitch framework
+Category: Framework
+================================================
+
+OVERVIEW
+--------
+Fundraising is a process, not an event. Most founders who fail to raise either approach it too early or approach the wrong investors. This checklist helps determine if you're ready and what to prepare.
+
+PRE-SEED / ANGEL ROUND (₹25 lakh - ₹2 crore)
+----------------------------------------------
+You're ready when:
+□ You have a working prototype or MVP (even basic)
+□ You have 10-50 early users giving real feedback
+□ At least 1 paying customer (even ₹1 paid validates willingness to pay)
+□ Clear articulation of the problem, solution, and target customer
+□ 2-3 slide deck maximum (angels invest in people more than decks)
+□ Founders are full-time committed (or have clear date of going full-time)
+
+What angels evaluate:
+- Do I believe these founders can figure it out? (People bet)
+- Is this a real problem? (Validation bet)
+- Is the market large enough? (Size bet)
+- Will they use my money wisely? (Execution bet)
+
+SEED ROUND (₹1 crore - ₹15 crore)
+------------------------------------
+You're ready when:
+□ Product is live and being actively used
+□ 50-200 active users with measurable retention
+□ Evidence of product-market fit signal (retention above 30% at 30 days)
+□ Clear hypothesis for what the seed money will prove
+□ Team is complete enough to execute on the hypothesis
+□ 10-12 slide pitch deck is polished
+□ Financial model showing path to Series A metrics
+
+What seed investors evaluate:
+- Traction (even early is okay, but must show direction)
+- Founder-market fit (why these founders for this problem)
+- Market size (must be $500M+ TAM)
+- Team quality (at least 1 technical + 1 business/domain founder)
+- Clear use of funds with milestones
+
+SERIES A (₹20 crore - ₹100 crore)
+-------------------------------------
+You're ready when:
+□ Revenue: ₹2-15 crore ARR depending on sector
+□ Month-over-month growth: 10-15% consistently for 6+ months
+□ Retention: DAU/MAU above 30% (B2C), NRR above 100% (B2B SaaS)
+□ Unit economics: LTV:CAC above 3:1 and trending positive
+□ Clear repeatable customer acquisition process
+□ Team: 10-30 employees with clear org structure
+□ Clear thesis for how Series A capital accelerates proven growth
+
+India Series A benchmarks by sector:
+- SaaS: ₹5-15 crore ARR, 15%+ MoM growth
+- D2C: ₹20-50 crore GMV with 40%+ gross margin
+- Marketplace: ₹50-200 crore GMV with 15%+ take rate
+- FinTech: Depends heavily on regulatory compliance and NPA ratios
+- EdTech: 50,000+ paying users, strong completion rates
+
+THE PITCH DECK — STANDARD 12 SLIDES
+-------------------------------------
+Slide 1 — Title/Hook: Company name, one-line description, key metric
+Slide 2 — Problem: The pain point, quantified, with customer evidence
+Slide 3 — Solution: Your product, simply explained
+Slide 4 — Why Now: What changed that makes this the right moment
+Slide 5 — Market Size: TAM, SAM, SOM (bottom-up methodology)
+Slide 6 — Product: Screenshots, demo link, key features
+Slide 7 — Traction: The most important slide — show growth, engagement, revenue
+Slide 8 — Business Model: How you make money, pricing, unit economics
+Slide 9 — Go-to-Market: How you acquire customers, channels, CAC
+Slide 10 — Competition: Honest competitive landscape, your differentiation
+Slide 11 — Team: Why YOU are the right people for this, relevant experience
+Slide 12 — Ask: How much you're raising, use of funds, milestones you'll hit
+
+TOP 5 REASONS INDIAN STARTUPS FAIL TO RAISE
+--------------------------------------------
+1. Approaching wrong stage investor (seed company pitching Series A funds)
+2. No evidence of customer willingness to pay (everything is free)
+3. Market size too small or too narrowly defined
+4. Weak team (no technical founder for technical product)
+5. Financial projections with no grounded assumptions ("we'll grow 10x every year")

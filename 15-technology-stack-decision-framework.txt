@@ -1,0 +1,113 @@
+TECHNOLOGY STACK DECISION FRAMEWORK
+Source: Martin Fowler ThoughtWorks, AWS Well-Architected Framework, YC engineering advice
+Category: Framework
+================================================
+
+THE CARDINAL RULE OF EARLY-STAGE TECH
+---------------------------------------
+"Choose boring technology." — Dan McKinley (Stripe engineer)
+Boring means: Proven, well-documented, large talent pool, long-term support. The risk of a startup failing from using the wrong technology is lower than the risk of failing from building too slowly or the wrong thing.
+
+FRONTEND TECHNOLOGY
+--------------------
+React.js: The safe choice. 40% of all web development globally. Largest talent pool. Most third-party components. Choose this if: You need a team, you want maximum hiring flexibility, you're building a data-rich interface.
+
+Next.js (built on React): Best for SEO-dependent products. Server-side rendering = faster load, better search indexing. Choose for: Content sites, e-commerce, B2C products where discovery matters.
+
+Vue.js: Gentler learning curve than React. Smaller but loyal community. Good choice if founders are learning frontend.
+
+For most Indian startups: Start with React or Next.js. The talent pool in India for React is 3x the pool for alternatives.
+
+BACKEND TECHNOLOGY
+------------------
+Node.js: Same language as frontend (JavaScript), large talent pool in India, excellent for real-time features. Good for: APIs, real-time apps, microservices.
+
+Python (FastAPI or Django): Best for AI/ML heavy products. Massive data science ecosystem. Choose if: Your product has significant AI components or data processing. Most AI engineers code in Python.
+
+Java/Spring Boot: Enterprise standard. Excellent for high-scale, transactional systems. Overkill for early stage but may be required if integrating with legacy enterprise systems (SAP, Oracle).
+
+Go (Golang): Performance-critical systems, microservices at scale. Premature for most startups — use when you have scale problems.
+
+For most Indian startups: Node.js or Python depending on whether AI is core to your product.
+
+DATABASE CHOICES
+----------------
+PostgreSQL: The best general-purpose database. Free, open-source, extremely powerful, handles 99% of use cases. Use as your primary database.
+
+MongoDB: Good for unstructured/variable data. Not needed if you can define your schema upfront. Overused by junior engineers.
+
+Redis: In-memory cache. Use for: Session management, rate limiting, real-time leaderboards, caching expensive queries. Every production app needs Redis eventually.
+
+Vector databases (for AI/RAG applications):
+- Pinecone: Managed, easy to start, expensive at scale
+- Weaviate: Open-source, self-hostable, good performance
+- Qdrant: Open-source, fastest retrieval performance
+- pgvector: PostgreSQL extension — adds vector capabilities to your existing Postgres. Best starting choice for RAG because no separate infrastructure needed.
+
+For most Indian startups: PostgreSQL as primary + Redis for caching. Add vector database when building AI features.
+
+CLOUD INFRASTRUCTURE
+---------------------
+AWS (Amazon Web Services): Market leader. Most services available. Largest talent pool. Best documentation. Most expensive.
+Google Cloud (GCP): Best for AI/ML workloads (TPUs, Vertex AI). Competitive pricing. Choose if heavy ML is core.
+Microsoft Azure: Best for Microsoft-heavy enterprise integrations (Office 365, Active Directory). Relevant if selling to Indian enterprises already on Azure.
+
+India-specific: AWS Mumbai region has best latency for Indian users. All three have Mumbai/Hyderabad data centers.
+
+Starting infrastructure for Indian startups:
+Stage 1 (0-1000 users): Single server (AWS EC2 t3.medium) + RDS PostgreSQL + S3 for files. Cost: ₹5,000-15,000/month.
+Stage 2 (1000-10,000 users): Auto-scaling EC2 + managed RDS + CloudFront CDN + Redis ElastiCache. Cost: ₹20,000-60,000/month.
+Stage 3 (10,000+ users): Container orchestration (ECS/Kubernetes) + read replicas + dedicated infrastructure. Cost: ₹1-5 lakh/month.
+
+AI/ML STACK FOR STARTUPS
+--------------------------
+LLM APIs (don't train your own model unless you must):
+- OpenAI (GPT-4, GPT-4o): Most capable, most expensive
+- Anthropic (Claude): Strong reasoning, good for complex analysis
+- Google (Gemini): Long context window (1M tokens), competitive pricing
+- Meta (Llama 3): Open source, self-hostable, no API cost at scale
+
+When to self-host Llama vs use API:
+API: When starting out, when data privacy isn't critical, when volume is moderate
+Self-host: When you have >1 million requests/month AND privacy is critical AND you have ML engineers
+
+RAG Stack (for retrieval-augmented generation):
+1. Document ingestion: Unstructured.io or LlamaIndex for parsing
+2. Chunking: LangChain text splitters (500-1000 token chunks with 20% overlap)
+3. Embedding model: OpenAI text-embedding-3-small ($0.02/million tokens) or local model
+4. Vector store: pgvector (simplest), Pinecone (managed), Qdrant (performance)
+5. Retrieval: Top-K similarity search, then reranking (Cohere Rerank API)
+6. Generation: Claude or GPT-4 with retrieved context injected
+
+Agent frameworks:
+LangChain: Most popular, most documentation, some performance issues
+LlamaIndex: Better for RAG-heavy applications, cleaner data pipeline
+CrewAI: Multi-agent orchestration (multiple AI agents working together)
+LangGraph: More control over agent execution flow
+
+PAYMENT INFRASTRUCTURE
+-----------------------
+Razorpay: Best for India. Supports UPI, cards, net banking, EMI, payment links. Easy integration. Standard pricing: 2% per transaction.
+PayU: Alternative to Razorpay, competitive pricing for high volume
+Cashfree: Growing fast, competitive rates, good API documentation
+Stripe: Best for international payments. Not ideal for India-first (UPI integration weaker)
+Juspay: Checkout optimization, good conversion rates, used by major e-commerce
+
+MONITORING AND OBSERVABILITY
+-----------------------------
+Error tracking: Sentry (free tier covers most startups)
+Performance monitoring: New Relic or Datadog (expensive, but necessary at scale)
+Logs: CloudWatch (AWS) or Grafana + Loki (open source)
+Uptime: UptimeRobot (free), Better Uptime (paid)
+Analytics: PostHog (self-hosted, free) or Mixpanel (paid) or Amplitude (paid)
+
+WHAT NOT TO BUILD YOURSELF EARLY
+----------------------------------
+Authentication: Use Supabase Auth, Firebase Auth, or Auth0. Never build your own.
+Payments: Use Razorpay. Never build payment processing.
+Email: Use SendGrid, Resend, or AWS SES. Never build email infrastructure.
+SMS: Use Twilio, Exotel, or MSG91. Never build SMS infrastructure.
+Search: Use Algolia or Meilisearch. Don't build search from scratch.
+Document storage: Use AWS S3. Don't build file storage.
+
+The principle: Use paid services for everything except your core differentiator. Time is your most valuable resource at early stage. Build only what competitors cannot buy.

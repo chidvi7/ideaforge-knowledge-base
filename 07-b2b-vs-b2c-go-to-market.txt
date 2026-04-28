@@ -1,0 +1,47 @@
+B2B VS B2C GO-TO-MARKET STRATEGY
+Source: OpenView Partners GTM Framework, First Round Capital, a16z GTM playbooks
+Category: Framework
+================================================
+
+B2B (Business-to-Business) GTM
+--------------------------------
+Sales cycle: 1-12 months
+Decision makers: 4-7 stakeholders typically involved
+CAC: ₹50,000 - ₹10,00,000 depending on deal size
+LTV: High (2-7 year relationships common)
+Key channels: LinkedIn outbound, industry events, partner ecosystem, referrals from existing customers
+India-specific: CXO relationships matter enormously. "Who do you know?" opens more doors than product quality alone.
+
+Top B2B GTM motions:
+1. Outbound sales: SDR prospecting → AE demo → procurement → legal → close. Works for deals above ₹5 lakh ACV
+2. Inbound marketing: SEO + thought leadership generates leads. Works when sales cycle is under 30 days
+3. Product-led growth (PLG): Free tier or trial that upgrades. Works best for SaaS with developer or end-user buyers (not top-down enterprise)
+4. Partner/channel: Sell through system integrators, consultants, or marketplaces. Works well in India (SAP, Salesforce, AWS partner ecosystems)
+5. Account-based marketing (ABM): Hyper-targeted campaign per named account. For enterprise deals above ₹25 lakh
+
+B2C (Business-to-Consumer) GTM
+--------------------------------
+Sales cycle: Minutes to days
+Decision makers: 1-2 (individual + sometimes family)
+CAC: ₹150 - ₹3,000 depending on category
+LTV: Lower (higher churn, shorter relationships)
+Key channels: Performance marketing (Meta, Google), influencer marketing, app store optimization, viral loops
+India-specific: WhatsApp sharing drives organic growth. Referral programs with cash/discount rewards work better than "invite a friend" messaging.
+
+Top B2C GTM motions:
+1. Performance marketing: Paid acquisition via Facebook/Instagram/Google. CAC must be below LTV/3 to be sustainable
+2. Influencer marketing: Micro-influencers (10K-500K followers) have 3-5x better ROI than macro in India
+3. Viral/referral loops: Meesho's refer-and-earn drove 70% of new user acquisition
+4. App store optimization: 60% of Indian app downloads are from search (not ads)
+5. Community-led: Build WhatsApp/Telegram communities before launch. DealShare, MamaEarth used this effectively
+
+KEY DIFFERENCES INDIA B2B VS B2C
+-----------------------------------
+Factor | B2B India | B2C India
+Sales motion | Relationship-driven | Transaction-driven
+Trust | Company brand + individual trust | Brand + social proof
+Payment | Wire transfer, corporate credit | UPI, cash on delivery
+Contract | 12-24 month agreements | Monthly or per-use
+Churn risk | Low (switching costs high) | High (alternative always available)
+Language | English acceptable in Tier-1 | Regional language essential
+Decision speed | Slow (committee approval) | Fast (impulse often)

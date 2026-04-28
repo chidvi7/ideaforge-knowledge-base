@@ -1,0 +1,166 @@
+LEAN STARTUP VALIDATION CHECKLIST
+Source: Eric Ries "The Lean Startup", Steve Blank "The Four Steps to the Epiphany", IDEO Design Thinking
+Category: Framework
+================================================
+
+OVERVIEW
+--------
+The Lean Startup methodology, developed by Eric Ries and refined by Steve Blank, is the dominant framework for validating startup ideas before investing significant capital. It replaced the traditional "write a business plan, raise money, build, launch" model with a faster Build-Measure-Learn cycle. Companies that have applied lean principles: Dropbox, Airbnb, Zappos, Buffer, Groupon.
+
+The core premise: Every startup is built on a set of assumptions. Most of those assumptions are wrong. The goal of the early stage is to identify which assumptions are wrong as cheaply and quickly as possible.
+
+THE BUILD-MEASURE-LEARN CYCLE
+------------------------------
+Build → smallest possible test of your assumption (Minimum Viable Product or simpler)
+Measure → collect data on whether the assumption holds
+Learn → update your mental model based on data
+Repeat → until you find something that works (persevere) or conclude it won't (pivot)
+
+Speed matters: The team that completes the most Build-Measure-Learn cycles wins. Not the team with the best initial plan.
+
+STAGE 1: PROBLEM VALIDATION (Before Building Anything)
+-------------------------------------------------------
+
+Checklist — Problem Validation:
+□ Can you describe the problem in one sentence without mentioning your solution?
+□ Have you interviewed 50+ potential customers about the problem?
+□ Do customers describe the problem spontaneously, or only after you prompt them?
+□ Is this a "hair on fire" problem (urgent, painful) or a "nice to have"?
+□ How do customers currently solve this problem?
+□ What do they hate about current solutions?
+□ Have you observed customers experiencing this problem firsthand?
+□ Are customers willing to pay for a better solution (validated by willingness to pre-pay or sign LOI)?
+
+Interview method (Mom Test by Rob Fitzpatrick):
+BAD question: "Would you use an app that does X?" (People lie to be polite)
+GOOD question: "Walk me through the last time you faced this problem"
+BAD question: "What features would you want?" (People request features they won't use)
+GOOD question: "How much does this problem cost you today? In time? In money? In frustration?"
+
+The Mom Test principle: Questions should be so factual that even your mom (who wants to support you) can't lie in answering them.
+
+Red flags in problem validation:
+- People say "interesting!" but won't describe any current pain
+- No one has tried to solve this before (usually means no market, not a gap)
+- The problem only occurs once a year or in rare circumstances
+- People describe workarounds that already work fine for them
+
+Green flags in problem validation:
+- People interrupt your question to describe their pain
+- Multiple interviewees describe the exact same frustration
+- People ask "when can I use this?" before you describe the solution
+- People are already paying for inferior alternatives
+
+STAGE 2: SOLUTION VALIDATION (Before Building Full Product)
+------------------------------------------------------------
+
+The Minimum Viable Product (MVP) is NOT:
+- A prototype with every feature you've planned
+- A "version 1.0" that's been in development for 6 months
+- A polished app before you've validated payment
+
+The MVP IS:
+- The minimum experiment to test your riskiest assumption
+- Something you can build in days or weeks, not months
+- Often not a product at all — it's a test
+
+MVP types (from lowest to highest effort):
+1. Landing page MVP: Build a one-page site describing the product. Run ads. Count signups. Cost: ₹5,000-10,000 in ads. Tests: Is there demand?
+2. Concierge MVP: Deliver the service manually, pretending it's automated. Tests: Do people value the outcome?
+3. Wizard of Oz MVP: The product looks automated but humans do it behind the scenes. Tests: Does the solution work before you automate it?
+4. Prototype MVP: Working mockup that demonstrates core flow. Tests: Is the experience good?
+5. Single-feature MVP: Full working product with only 1 feature. Tests: Does the core value proposition work?
+6. Pre-sales MVP: Sell before you build. Take deposits, LOIs, or pre-orders. Tests: Will people actually pay?
+
+Famous MVP examples:
+- Dropbox: Drew Houston made a VIDEO showing how Dropbox would work. Overnight signups went from 5,000 to 75,000. No product built.
+- Zappos: Nick Swinmurn photographed shoes at local stores, posted them online. When orders came in, he bought the shoes at retail and shipped them. Proved people would buy shoes online.
+- Airbnb: Founders rented out air mattresses in their San Francisco apartment. Proved people would stay in strangers' homes.
+- Buffer: Joel Gascoigne put up a landing page for Buffer. Clicked "sign up" button. Page said "Coming soon." 120 signups in first few hours. Proved demand existed before writing a line of code.
+
+STAGE 3: BUSINESS MODEL VALIDATION
+------------------------------------
+
+Checklist — Business Model:
+□ Who is the paying customer? (May be different from the user)
+□ What specific value do they receive that justifies payment?
+□ What is the pricing model? (Per user, per usage, flat fee, freemium, marketplace commission)
+□ What is the annual contract value (ACV)?
+□ What is the estimated customer acquisition cost (CAC)?
+□ What is the estimated customer lifetime value (LTV)?
+□ Is LTV at least 3x CAC? (Minimum viable unit economics)
+□ What is the gross margin? (Revenue minus direct cost of delivering service)
+□ At what revenue level do you break even?
+□ What's the path to getting to break-even on current burn rate?
+
+Business model validation methods:
+- Charge from day one (even ₹1 validates willingness to pay)
+- Pilot programs with real budget commitments (even if you later refund)
+- Letters of intent with pricing specified
+- Pre-orders with deposits
+
+STAGE 4: GROWTH VALIDATION
+---------------------------
+
+Sustainable growth comes from:
+1. Paid acquisition: You buy customers through ads, sales, etc. Sustainable only if LTV > 3x CAC
+2. Viral growth: Each user brings new users (viral coefficient K > 1 is explosive growth)
+3. Sticky growth: Existing customers keep using and paying (measured by retention)
+4. Content/SEO: Organic discovery through search or content (slow but durable)
+
+Viral coefficient calculation:
+K = (number of invitations each user sends) × (conversion rate of those invitations)
+If K > 1: Viral (every user brings more than 1 new user — exponential growth)
+If K = 0.5: Each user brings 0.5 users. You need 2 customers acquired to net 1 from virality.
+
+Indian market growth benchmarks:
+- WhatsApp viral coefficient in India at peak: estimated K = 1.4-1.7
+- Meesho viral coefficient: K ≈ 1.2 (social commerce model)
+- Typical B2B SaaS: K = 0.05-0.15 (referrals work but slowly)
+
+STAGE 5: SCALING VALIDATION
+-----------------------------
+
+Before scaling, validate:
+□ Retention at 90 days is above 30% (users still using 3 months later)
+□ NPS (Net Promoter Score) above 40 (users recommend to friends)
+□ LTV:CAC ratio above 3:1
+□ CAC payback period under 12 months (B2B), under 6 months (B2C)
+□ Gross margin above 50% (for software), above 20% (for marketplace)
+□ Month-over-month revenue growth above 10%
+□ Core product works reliably at 10x current load
+□ Customer support load scales sub-linearly with customer growth
+
+THE PIVOT FRAMEWORK
+-------------------
+A pivot is a structured course correction designed to test a new hypothesis about the product, business model, or growth strategy.
+
+Types of pivots (from Lean Startup):
+1. Zoom-in pivot: A single feature becomes the whole product
+2. Zoom-out pivot: The single product becomes one feature of a bigger product
+3. Customer segment pivot: Same product, different customer
+4. Customer need pivot: Different problem for same customer
+5. Platform pivot: App becomes platform (or reverse)
+6. Business architecture pivot: High margin/low volume → high volume/low margin (or reverse)
+7. Value capture pivot: Different monetization model
+8. Technology pivot: Same solution, different technology to build it
+
+When to pivot vs when to persevere:
+PIVOT signals: Multiple customer segments reject the product for the same reason / Retention is below 20% at month 1 / 50+ sales conversations with <5% close rate / Core metric has been flat for 3+ months despite changes
+PERSEVERE signals: Retention is improving, even if slowly / You're learning each week and iterating / At least some customers love the product deeply / You haven't yet found the actual root cause of low growth
+
+The dangerous middle: Many startups die because they "almost pivot" — change things gradually rather than making a decisive pivot when the data calls for it. When data says pivot, pivot fully.
+
+LEAN STARTUP IN INDIA — SPECIAL CONSIDERATIONS
+------------------------------------------------
+Indian market validation requires extra attention to:
+
+Price sensitivity testing: Indians negotiate. The price someone says they'll pay is usually 40-60% of what they actually said. Always offer a paid pilot at your real price.
+
+Trust building: Indian B2B buyers often require 3-5 meetings before signing. Factor this into validation timeline expectations.
+
+Tier-1 vs Tier-2 differences: A product validated in Bangalore may not work in Tier-2 cities without significant changes. Language, internet reliability, payment methods, and price sensitivity all differ.
+
+WhatsApp as primary channel: 80% of Indian SMBs use WhatsApp for business communication. Validation experiments via WhatsApp often outperform app-based approaches.
+
+Festival timing: Major purchase decisions slow down during festive periods (except D2C which accelerates). B2B sales slow in Oct-Nov during Diwali season.
